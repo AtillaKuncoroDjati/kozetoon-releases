@@ -1,42 +1,32 @@
-# KOZETOON — Unduhan Android
+<p align="center">
+  <img src="docs/kozetoon-banner.png" alt="Logo KOZETOON" width="760">
+</p>
+
+<h1 align="center">KOZETOON untuk Android</h1>
+
+<p align="center">Aplikasi untuk membaca manga, manhwa, dan manhua di Android.</p>
+
+<p align="center">
+  <a href="https://github.com/AtillaKuncoroDjati/kozetoon-releases/releases/latest">Unduh APK terbaru · v1.1.3</a>
+  ·
+  <a href="https://github.com/AtillaKuncoroDjati/kozetoon-releases/releases">Semua rilis</a>
+</p>
 
 <!-- kozetoon-build:25 -->
 
-Rilis stabil pengganti **1.1.2**, 12 Oktober 2026. Versi ini memakai kembali dasar
-**1.1.1**, dengan progres backup, foto profil GIF yang bisa di-crop, dan notifikasi versi baru.
-Android 7.0 ke atas, ARM64; x86_64 tersedia untuk emulator. Kode sumber tetap private.
+Rilis terbaru **1.1.3**, diterbitkan 8 Desember 2026. Pembaruan ini menyesuaikan
+scraper Shinigami dengan feed terbaru dan pagination chapter berbasis cursor.
+Katalog lokal, bookmark, progres baca, dan tampilan tetap dipertahankan.
+Android 7.0 ke atas, ARM64; x86_64 tersedia untuk emulator. Kode sumber aplikasi
+dikelola terpisah dan tidak termasuk dalam repository distribusi ini.
 
-**[Unduh APK terbaru](https://github.com/AtillaKuncoroDjati/kozetoon-releases/releases/download/v1.1.2/KOZETOON-1.1.2-local.apk)**
+## Perubahan versi 1.1.3
 
-## Perubahan versi ini
+- Scraper Shinigami mengikuti feed terbaru dan pagination chapter berbasis cursor.
+- Validasi katalog menerima subdomain Shinigami yang berubah.
+- Katalog lokal, bookmark, progres baca, dan tampilan tetap dipertahankan.
 
-- **Kembali ke dasar 1.1.1.** Perubahan reader, Lanjut baca, folder Library dan
-  tampilan kesehatan backup pada 1.1.2 sebelumnya dibatalkan. Bookmark, riwayat,
-  posisi baca, profil, pengaturan dan download yang sudah ada dipertahankan.
-  File backup dari 1.1.2 sebelumnya tetap bisa dibaca; data folder yang sudah
-  tersimpan tetap dipertahankan dalam backup, meskipun pengelolaan folder tidak
-  ditampilkan pada versi pengganti ini.
-- **Garis progres backup.** Saat memilih Cadangkan sekarang, tampil tahap proses,
-  persentase dan estimasi waktu untuk tahap tersebut. Persentase dihitung dari
-  jumlah catatan atau byte yang benar-benar diproses. Saat jumlah pekerjaan belum
-  diketahui, indikator bergerak dan menampilkan Menghitung estimasi. Setiap tahap
-  memiliki progres sendiri, jadi persentasenya dapat mulai kembali saat masuk
-  tahap berikutnya. **100%** ditampilkan setelah seluruh salinan selesai diperiksa.
-  Kegagalan tetap diberi keterangan dan tidak ditampilkan sebagai backup selesai.
-- **Profil GIF bergerak dan crop.** Pilih GIF, geser posisi dan atur zoom, lalu
-  Gunakan foto dan Simpan profil. GIF tetap bergerak pada profil dan top bar;
-  urutan frame, durasi dan pengulangan aslinya dipertahankan. Foto JPG, PNG dan
-  WebP masih dapat digunakan. Profil GIF ikut backup lokal.
-- **Notifikasi versi baru KOZETOON.** Pemeriksaan rilis berjalan di latar belakang
-  sekitar setiap 6 jam saat ada internet dan baterai tidak rendah. Notifikasi juga
-  mengenali penyempurnaan dengan nomor versi yang sama. Ketuk **Lihat update** untuk
-  menuju panel pembaruan di aplikasi, membaca catatan perubahan dan mengunduh APK.
-  Setiap rilis hanya diberitahukan satu kali; menutup notifikasinya tidak menyebabkan
-  pemberitahuan yang sama muncul berulang. Notifikasi chapter tetap diatur terpisah.
-  Nada bawaan Level Up mengikuti pilihan hening, volume dan pengaturan HP.
-- **Update melalui aplikasi.** Pengguna 1.1.2 yang sebelumnya tetap bisa menerima
-  APK pengganti dari Cek update. Nomor versi yang terlihat tetap **1.1.2**.
-  Pilih Update/Pasang, tanpa uninstall terlebih dahulu.
+**[Buka halaman unduhan terbaru](https://github.com/AtillaKuncoroDjati/kozetoon-releases/releases/latest)** untuk APK dan checksum.
 
 ## Pemasangan dan update
 
@@ -57,9 +47,9 @@ Jika izin belum aktif, ketuk **Izinkan notifikasi pembaruan** dan setujui dialog
 Pengguna yang sudah memberikan izin notifikasi chapter memakai izin aplikasi yang sama;
 kategori **Pembaruan aplikasi** memiliki pengaturan tersendiri.
 
-Contoh pemberitahuan: **KOZETOON 1.1.3 sudah tersedia**. Keterangan:
+Contoh pemberitahuan: **KOZETOON 1.1.4 sudah tersedia**. Keterangan:
 **Ketuk untuk melihat perubahan dan memperbarui aplikasi.** Tombol: **Lihat update**.
-Nomor 1.1.3 hanya contoh untuk rilis mendatang, bukan rilis saat ini.
+Nomor 1.1.4 hanya contoh untuk rilis mendatang, bukan rilis saat ini.
 
 Pemeriksaan ini mengambil metadata rilis, bukan APK atau chapter. Untuk memasang,
 pilih Unduh update lalu Pasang update sendiri. Jadwal dapat terlambat karena
@@ -146,9 +136,9 @@ Proses native Android perlu diuji pada HP pengguna.
 
 ## Informasi APK dan pengujian
 
-- Ukuran: 137019207 byte, sekitar 130.7 MiB. Katalog awal: 1.572 cerita / 149.626 chapter.
+- Ukuran APK v1.1.3: 137054995 byte, sekitar 130.7 MiB.
 - Package: id.kozetoon.local. Sertifikat sama dengan versi sebelumnya.
-- SHA-256: `5d7ae9f5a74af33d4f739bcf6ff9d48c1c640e5c7d47d6ffb10afc3859d67ac5`.
+- SHA-256 APK v1.1.3: `1dd730c0d794ec1ad5eafa1c12880562aa6f8e76d202e948a9f6991693c475f0`.
 - Pengujian backup/GIF, migrasi data dan updater dijalankan di PC. GIF hasil crop
   diperiksa dengan decoder terpisah, termasuk durasi, pengulangan dan disposal frame.
 - UI diuji pada 320 × 568 dan 393 × 851. APK, seed, audio, sembilan poster dan
